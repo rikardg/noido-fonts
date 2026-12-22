@@ -13,6 +13,7 @@ Features (one per family, none on by default):
 - `newcm` (New Computer Modern 8.1.1, family name `NewComputerModern`)
 - `monaspace-neon` (Monaspace Neon 1.400)
 - `alegreya-sans` (Alegreya Sans)
+- `noto-emoji` (Noto Emoji 3.002, one colour, weight 400 only)
 
 Each family's folder under `fonts/` holds its upstream files, its licence
 and a `SOURCE.md` with URL, version and file list.

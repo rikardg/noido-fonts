@@ -69,7 +69,8 @@ mod tests {
         feature = "libertinus-sans",
         feature = "newcm",
         feature = "monaspace-neon",
-        feature = "alegreya-sans"
+        feature = "alegreya-sans",
+        feature = "noto-emoji"
     )))]
     fn without_features_there_are_no_faces() {
         assert!(faces().is_empty());
@@ -93,14 +94,16 @@ mod tests {
         feature = "libertinus-sans",
         feature = "newcm",
         feature = "monaspace-neon",
-        feature = "alegreya-sans"
+        feature = "alegreya-sans",
+        feature = "noto-emoji"
     ))]
     fn all_families_present() {
         let count = |name: &str| faces().iter().filter(|f| f.family == name).count();
-        assert_eq!(faces().len(), 4 + 4 + 3 + 4 + 4 + 3);
+        assert_eq!(faces().len(), 4 + 4 + 3 + 4 + 4 + 3 + 1);
         assert_eq!(count("Libertinus Serif"), 4);
         assert_eq!(count("Libertinus Sans"), 3);
         assert_eq!(count("Monaspace Neon"), 4);
         assert_eq!(count("Alegreya Sans"), 3);
+        assert_eq!(count("Noto Emoji"), 1);
     }
 }

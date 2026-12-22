@@ -13,6 +13,7 @@ const FAMILIES: &[(&str, &str, &str)] = &[
     ("newcm", "newcm", "License.txt"),
     ("monaspace-neon", "monaspace-neon", "LICENSE"),
     ("alegreya-sans", "alegreya-sans", "OFL.txt"),
+    ("noto-emoji", "noto-emoji", "OFL.txt"),
 ];
 
 fn main() {

@@ -1,6 +1,6 @@
 [package]
 name = "noido-fonts"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 description = "Bundled, deflated fonts for noido's typesetter, one feature per family"
 license = "OFL-1.1 AND LPPL-1.3c"
@@ -14,6 +14,7 @@ libertinus-sans = []
 newcm = []
 monaspace-neon = []
 alegreya-sans = []
+noto-emoji = []
 
 [build-dependencies]
 flate2 = "1"
